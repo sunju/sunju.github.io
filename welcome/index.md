@@ -55,6 +55,7 @@ CEO, [FluentOpt Inc.](https://fluentopt.ai/)
 
 - **Event & Talk**: [Gurobi Powering Decisions Optimization Summit 2027
 ](https://www.gurobi.com/resources/inperson-events/powering-decisions-optimization-summit-2027) (Denver, Mar 16--17, 2027) 
+- **Event**: [Lab of the Future Congress USA 2027](https://www.lab-of-the-future.com/USA/) (Boston, Mar 8--9, 2027) 
 - **Talk**: [University of Arizona Biomedical Informatics (BMI) and Clinical Informatics (CI) Grand Rounds](https://phoenixmed.arizona.edu/bmi/grand-rounds) (Remote, Feb 16, 2027) 
 
 #### Past
