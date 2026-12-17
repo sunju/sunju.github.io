@@ -38,6 +38,7 @@ tags: top
 ### Undergrads
 
 - [Chongwei Chen](https://www.linkedin.com/in/chongwei-chen-99b0072b7/) (Math & CS&E)
+- [Yit Xiaang Ztang](https://www.linkedin.com/in/ztangyitxiaang/) (DS)
 
 ### PhD & Postdoc Alumni 
 

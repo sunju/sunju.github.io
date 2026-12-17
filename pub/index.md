@@ -25,28 +25,25 @@ Paper profile: \[[Google Scholar](http://scholar.google.com/citations?user=V6FaD
 > &nbsp; &nbsp;  Zhong Zhuang,  Yash Travadi, Zhihui Zhu,  **Ju Sun**. 
 
 > **Superquantiles for Robust Regression with High-Dimensional Targets**.  
-> &nbsp; &nbsp; Tiancong Chen, Hengkang Wang, Chuan He, Ying Cui, **Ju Sun**. Under review for IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI), 2025.  
+> &nbsp; &nbsp; Tiancong Chen, Hengkang Wang, Chuan He, Ying Cui, **Ju Sun**. 
 
 > **Neural Topology Optimization with Principled Constrained Optimization**.  
-> &nbsp; &nbsp; Ryan Devera, Binyao Guo, Buyun Liang, Qizhi He, **Ju Sun**. Under review for SIAM Journal on Scientific Computing (SISC), 2025. 
+> &nbsp; &nbsp; Ryan Devera, Binyao Guo, Buyun Liang, Qizhi He, **Ju Sun**.
 
 > **The Renaissance of Line Search for Deep Learning?**.    
-> &nbsp; &nbsp; Chongwei Chen, Yuxiang Wan, Wenjie Zhang, Sinian Zhang, **Ju Sun**. Under review for International Conference on Learning Representations (ICLR), 2026.
+> &nbsp; &nbsp; Chongwei Chen, Yuxiang Wan, Wenjie Zhang, Sinian Zhang, **Ju Sun**. 
 
 > **Direct Optimization of Selective Classifier for Auto-Labeling via Exact Reformulation**.    
-> &nbsp; &nbsp; Lingjie Su, Sihang Zhang, Jiandong Chen, Yi Chen, Guanchen Li, Ramya Korlakai Vinayak, **Ju Sun**. Under review for International Conference on Learning Representations (ICLR), 2026. 
+> &nbsp; &nbsp; Lingjie Su, Sihang Zhang, Jiandong Chen, Yi Chen, Guanchen Li, Ramya Korlakai Vinayak, **Ju Sun**. 
 
 > **Zero-Shot Blind Inpainting with Flow Matching**.    
-> &nbsp; &nbsp; Wenjie Zhang, Yuxiang Wan, Vivek Kumar, Sinian Zhang, Shancong Mou, **Ju Sun**. Under review for International Conference on Learning Representations (ICLR), 2026. 
-
-> **FLINT: A Simultaneous Emulator for Discontinuous and Smooth Structures with PINNs**.    
-> &nbsp; &nbsp; Ryan Devera, Gavin M. Kunesh, **Ju Sun**, Ismail Alkhouri, Jonah M. Miller. Under review for International Conference on Learning Representations (ICLR), 2026. 
+> &nbsp; &nbsp; Wenjie Zhang, Yuxiang Wan, Vivek Kumar, Sinian Zhang, Shancong Mou, **Ju Sun**.
 
 > **Boldness: Evaluating Models under Label-Changing Edits via Diffusion Latent Optimization**.    
-> &nbsp; &nbsp; Tiancong Chen, Hengkang Wang, **Ju Sun**. Under review for International Conference on Learning Representations (ICLR), 2026. 
+> &nbsp; &nbsp; Tiancong Chen, Hengkang Wang, **Ju Sun**. 
 
 > **Your Video Model Is Also an Image Model: Two Priors for Video Restoration**.    
-> &nbsp; &nbsp; Qiaozhi Huang, Gaoxiang Luo, Yuxiang Wan, Wenjie Zhang, Hengkang Wang, **Ju Sun**. Under review for AAAI Conference on Artificial Intelligence (AAAI), 2026.
+> &nbsp; &nbsp; Qiaozhi Huang, Gaoxiang Luo, Yuxiang Wan, Wenjie Zhang, Hengkang Wang, **Ju Sun**. 
 
 > **Object Detection with Reject Option**.   
 > &nbsp; &nbsp; Jiandong Chen, Yi Chen, Ramya Korlakai Vinayak, **Ju Sun**. 2026.
@@ -175,6 +172,8 @@ Paper profile: \[[Google Scholar](http://scholar.google.com/citations?user=V6FaD
 
 ### Conferences and Workshops
 
+> **FLINT: A Simultaneous Emulator for Discontinuous and Smooth Structures with PINNs**.    
+> &nbsp; &nbsp; Ryan Devera, Gavin M. Kunesh, **Ju Sun**, Ismail Alkhouri, Jonah M. Miller. International Conference on Learning Representations (ICLR), 2027. 
 
 > **Metric-Aligned Confidence for Selective Medical Image Segmentation**.  
 > &nbsp; &nbsp; Sinian Zhang, Chongwei Chen, Jiandong Chen, Lingjie Su, Rui Zhang, Ramya Korlakai Vinayak, **Ju Sun**. Machine Learning for Health (ML4H), 2026. 
